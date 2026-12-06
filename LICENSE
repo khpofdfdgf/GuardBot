@@ -1,0 +1,43 @@
+PROPRIETARY SOURCE-AVAILABLE LICENSE AGREEMENT
+Copyright (c) 2026 DONG BUI BEO SIEU TO. All Rights Reserved.
+
+IMPORTANT - PLEASE READ CAREFULLY:
+This License Agreement ("Agreement") is a legal agreement between you ("User", "you", or "your") and [Tên của bạn / Tên tổ chức] ("Licensor", "Copyright Owner", or "we") regarding the source code, documentation, configuration files, scripts, assets, and any related materials ("Software") made publicly viewable in this repository.
+
+By viewing, accessing, downloading, or interacting with the Software, you agree to be bound by the terms and conditions of this Agreement. If you do not agree to these terms, you must immediately cease all access to and use of the Software and delete any local copies.
+
+1. OWNERSHIP AND INTELLECTUAL PROPERTY
+1.1. The Software is licensed, not sold. The Copyright Owner retains sole and exclusive ownership of all right, title, and interest in and to the Software, including all copyrights, trade secrets, know-how, and other intellectual property rights worldwide.
+1.2. Nothing in this Agreement grants you any ownership interest in the Software or any implied license under any patent, trademark, copyright, or other intellectual property right of the Copyright Owner.
+
+2. PERMITTED VIEWING AND PERSONAL EVALUATION
+2.1. Subject to the strict restrictions in Section 3, the Copyright Owner grants you a limited, revocable, non-exclusive, non-transferable, and non-sublicensable license to view and read the source code solely for personal learning, code inspection, or non-commercial evaluation.
+2.2. Any local clone, cache, or copy created automatically by your browser, Git client, or development environment during permitted viewing must remain strictly private on your personal device and may not be exposed, shared, or published elsewhere.
+
+3. STRICT PROHIBITIONS (UNLESS EXPLICITLY AUTHORIZED IN WRITING)
+Without the prior, explicit, and written permission of the Copyright Owner, you are strictly prohibited from doing any of the following, whether in whole or in part, directly or indirectly:
+3.1. No Modification or Derivative Works: You may not modify, alter, translate, adapt, refactor, decompile, disassemble, reverse-engineer (except to the extent explicitly permitted by applicable law notwithstanding this limitation), or create derivative works based on the Software.
+3.2. No Redistribution or Re-uploading: You may not copy, mirror, distribute, publish, re-upload, host, transmit, or share the Software—in original or altered form, as source code, compiled binaries, packages, containers, or snippets—on any website, repository, cloud storage, forum, chat platform, or third-party service.
+3.3. No Commercial Use or Sale: You may not sell, rent, lease, lend, sublicense, monetize, include in paid products/services, or use the Software for any commercial, business, or revenue-generating purpose.
+3.4. No Removal of Notices: You may not remove, obscure, or alter any copyright notices, author attributions, license headers, or proprietary markings contained within the Software.
+3.5. No Circumvention: You may not bypass or attempt to bypass any access controls, technical measures, or terms intended to enforce this Agreement.
+
+4. MODIFICATION REQUESTS, CONTRIBUTORS, AND PERMISSION PROCESS
+4.1. Modification Requests: Any User who wishes to modify, adapt, extend, or build upon the Software must first contact the Copyright Owner on Discord at username `tesr0384` to request prior explicit written permission and discuss scope, terms, and conditions.
+4.2. Contributors: Any person who wishes to submit changes, patches, pull requests, fixes, or other contributions ("Contributions") to the Software must first contact the Copyright Owner on Discord at `tesr0384` for approval before or upon submitting any Contribution.
+4.3. Assignment of Contributions: Unless otherwise agreed in writing with the Copyright Owner, any approved Contribution submitted by a Contributor is provided voluntarily without compensation and assigns all rights, title, and interest in that Contribution to the Copyright Owner, governed by this Agreement.
+4.4. No Implied Rights: Contacting `tesr0384`, opening an issue or pull request, or having code reviewed does not grant any license, ownership, or permission unless explicitly confirmed in writing by the Copyright Owner.
+4.5. Written Consent Only: Any exception to Section 3 requires explicit written consent issued directly by the Copyright Owner prior to the prohibited act. Verbal approvals, silence, lack of immediate objection, or platform features (such as public repository visibility or code-hosting fork/clone buttons) do NOT constitute permission or a waiver of rights under this Agreement.
+
+5. ENFORCEMENT AND TERMINATION
+5.1. Any breach of this Agreement automatically and immediately terminates your rights under Section 2.
+5.2. Upon termination or upon request by the Copyright Owner, you must immediately stop using the Software and permanently delete all copies and related materials in your possession or control.
+5.3. The Copyright Owner reserves the right to pursue all available legal and equitable remedies, including DMCA / copyright takedown notices, claims for damages, and injunctive relief, against unauthorized use, distribution, or infringement.
+
+6. NO WARRANTY AND LIMITATION OF LIABILITY
+6.1. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, SECURITY, AND NON-INFRINGEMENT.
+6.2. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA, LOSS OF PROFITS, BUSINESS INTERRUPTION, OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR THIS AGREEMENT.
+
+7. GENERAL PROVISIONS
+7.1. If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+7.2. Failure by the Copyright Owner to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision in the future.
